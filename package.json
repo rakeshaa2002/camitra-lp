@@ -1,0 +1,20 @@
+{
+  "name": "ca-mitra-website",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CA Mitra public website (Next.js). An initiative by Arquette Digital.",
+  "scripts": {
+    "dev": "next dev -p 3100",
+    "build": "next build",
+    "start": "next start -p 3100"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "dependencies": {
+    "lucide-react": "^1.87.0",
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
